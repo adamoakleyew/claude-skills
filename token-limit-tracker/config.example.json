@@ -1,0 +1,16 @@
+{
+  "_readme": "Copy to config.json and calibrate. Budgets are usage units (list-price USD equivalent), NOT official Anthropic numbers. Calibrate against /usage in Claude Code; see SKILL.md.",
+  "plan_name": "Claude Max 20x",
+  "session_5h_units": 200,
+  "week_units": 1100,
+  "week_premium_units": 1000,
+  "week_reset_anchor": null,
+  "alert_command": null,
+  "alert_pct": 80,
+  "_rough_starting_points": {
+    "Claude Max 20x": {"session_5h_units": 200, "week_units": 1100, "week_premium_units": 1000},
+    "Claude Max 5x": {"session_5h_units": 50, "week_units": 275, "week_premium_units": 250},
+    "Claude Pro": {"session_5h_units": 10, "week_units": 55, "week_premium_units": 50},
+    "_note": "Scaled naively from one calibrated Max 20x setup. Treat as placeholders until you calibrate your own."
+  }
+}

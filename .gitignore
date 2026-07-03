@@ -1,0 +1,6 @@
+# Per-user runtime artifacts — never committed
+*/data/
+*/dashboard.html
+*/config.json
+__pycache__/
+.DS_Store
